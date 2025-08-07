@@ -32,6 +32,14 @@ A Spring Boot 3.5.4 application built with Java 21 for managing transactions wit
 - MySQL 8+
 - Maven
 
+## API Documentation (Swagger UI)
+
+This application includes interactive API documentation via Swagger UI, powered by [springdoc-openapi](https://springdoc.org/).
+
+Once the application is running, you can access it at:
+
+http://localhost:8080/swagger-ui/index.html
+
 ### Database Setup
 
 Update `src/main/resources/application.properties`:
